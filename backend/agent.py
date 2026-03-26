@@ -29,7 +29,7 @@ def _load_sections() -> list[str]:
 
 # Wrap search_documents as an agent tool
 @function_tool
-def search_documents_tool(query: str, section_filter: str | None = None) -> str:
+def search_documents_tool(query: str) -> str:
     """Search the BMO 2025 Annual Report MDA section for relevant pages.
 
     Use this tool when the user asks about BMO-specific information such as
@@ -38,13 +38,12 @@ def search_documents_tool(query: str, section_filter: str | None = None) -> str:
 
     Args:
         query: A specific search query describing what information to find.
-        section_filter: Optional section name to restrict search to a specific part of the document.
 
     Returns:
         JSON with the top matching pages including page numbers, section headings,
         content types, text previews, and relevance scores.
     """
-    return search_documents(query, section_filter)
+    return search_documents(query)
 
 
 def create_agent() -> Agent:

@@ -1,6 +1,7 @@
 """Search tool for the agent — embeds query via OpenAI, searches Qdrant, reranks results."""
 
 import json
+import math
 
 from openai import OpenAI
 from qdrant_client import QdrantClient
@@ -78,6 +79,15 @@ def search_documents(query: str, section_filter: str | None = None) -> str:
     pairs = [[query, text] for text in texts]
     rerank_scores = _reranker.predict(pairs)
 
+    # Boost chart/diagram chunks when query is about visuals
+    _VISUAL_KEYWORDS = {"chart", "graph", "diagram", "visual", "pie", "bar", "trend", "plot",
+                        "pyramid", "framework", "org chart", "infographic", "illustration"}
+    query_lower = query.lower()
+    if any(kw in query_lower for kw in _VISUAL_KEYWORDS):
+        for i, text in enumerate(texts):
+            if "[CHART DESCRIPTION]" in text or "CHART DESCRIPTION" in text:
+                rerank_scores[i] += 2.0
+
     # Sort by rerank score descending, take top 5
     ranked = sorted(zip(rerank_scores, candidates), key=lambda x: x[0], reverse=True)[:5]
 
@@ -86,7 +96,6 @@ def search_documents(query: str, section_filter: str | None = None) -> str:
     for score, hit in ranked:
         payload = hit.payload
         # Normalize score to 0-1 using sigmoid
-        import math
         normalized_score = 1 / (1 + math.exp(-score))
         formatted.append({
             "page_num": payload.get("page_start"),
