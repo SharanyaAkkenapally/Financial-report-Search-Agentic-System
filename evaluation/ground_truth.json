@@ -1,0 +1,207 @@
+{
+  "test_cases": [
+    {
+      "id": 1,
+      "type": "factual",
+      "question": "What was BMO's reported net income for fiscal year 2025?",
+      "expected_answer": "BMO's reported net income for fiscal year 2025 was $8,725 million, an increase of $1,398 million or 19% from the prior year. Adjusted net income was $9,248 million, an increase of $1,799 million or 24%.",
+      "expected_tool_call": true,
+      "expected_sections": ["Net Income", "Financial Highlights"]
+    },
+    {
+      "id": 2,
+      "type": "factual",
+      "question": "What was BMO's book value per share in fiscal 2025?",
+      "expected_answer": "BMO's book value per share in fiscal 2025 was $111.57.",
+      "expected_tool_call": true,
+      "expected_sections": ["Financial Highlights"]
+    },
+    {
+      "id": 3,
+      "type": "factual",
+      "question": "What were BMO's total provisions for credit losses in 2025?",
+      "expected_answer": "Total provision for credit losses was $3,617 million, compared with $3,761 million in the prior year. PCL on impaired loans was $3,147 million and PCL on performing loans was $470 million.",
+      "expected_tool_call": true,
+      "expected_sections": ["Total Provision for Credit Losses", "Financial Highlights"]
+    },
+    {
+      "id": 4,
+      "type": "factual",
+      "question": "What was BMO's total revenue in fiscal 2025?",
+      "expected_answer": "BMO's total revenue was $36,274 million, an increase of $3,479 million or 11% from the prior year.",
+      "expected_tool_call": true,
+      "expected_sections": ["Revenue", "Financial Highlights"]
+    },
+    {
+      "id": 5,
+      "type": "factual",
+      "question": "What was BMO's market capitalization at the end of fiscal 2025?",
+      "expected_answer": "BMO's market capitalization at the end of fiscal 2025 was $123,513 million.",
+      "expected_tool_call": true,
+      "expected_sections": ["Financial Highlights"]
+    },
+    {
+      "id": 6,
+      "type": "factual",
+      "question": "How many employees does BMO have?",
+      "expected_answer": "BMO had approximately 53,234 employees.",
+      "expected_tool_call": true,
+      "expected_sections": ["Ten-Year Statistical Review"]
+    },
+    {
+      "id": 7,
+      "type": "factual",
+      "question": "What was the efficiency ratio reported by BMO in 2025?",
+      "expected_answer": "BMO's reported efficiency ratio was 58.2% and adjusted efficiency ratio was 56.3% in fiscal 2025.",
+      "expected_tool_call": true,
+      "expected_sections": ["Financial Objectives", "Financial Highlights"]
+    },
+    {
+      "id": 8,
+      "type": "factual",
+      "question": "What was BMO's dividend per share in 2025?",
+      "expected_answer": "Dividends declared per common share in fiscal 2025 totalled $6.44.",
+      "expected_tool_call": true,
+      "expected_sections": ["Total Shareholder Return and Other Information", "Financial Highlights"]
+    },
+    {
+      "id": 9,
+      "type": "factual",
+      "question": "What is BMO's total assets figure for 2025?",
+      "expected_answer": "BMO's total assets were approximately $1,476 billion ($1.5 trillion) as at October 31, 2025.",
+      "expected_tool_call": true,
+      "expected_sections": ["Financial Highlights"]
+    },
+    {
+      "id": 10,
+      "type": "factual",
+      "question": "What was the net interest margin for BMO in 2025?",
+      "expected_answer": "BMO's overall net interest margin was 1.65% in fiscal 2025.",
+      "expected_tool_call": true,
+      "expected_sections": ["Revenue", "Financial Highlights"]
+    },
+    {
+      "id": 11,
+      "type": "factual",
+      "question": "What was BMO's non-interest expense in fiscal 2025?",
+      "expected_answer": "BMO's reported non-interest expense was $21,107 million, an increase of $1,608 million or 8% from the prior year.",
+      "expected_tool_call": true,
+      "expected_sections": ["Non-Interest Expense"]
+    },
+    {
+      "id": 12,
+      "type": "factual",
+      "question": "What were BMO's gross impaired loans as at October 31, 2025?",
+      "expected_answer": "BMO's total gross impaired loans and acceptances were $7,091 million as at October 31, 2025.",
+      "expected_tool_call": true,
+      "expected_sections": ["Changes in Gross Impaired Loans"]
+    },
+    {
+      "id": 13,
+      "type": "factual",
+      "question": "What was BMO's dividend payout ratio in fiscal 2025?",
+      "expected_answer": "BMO's dividend payout ratio in fiscal 2025 was 56.2%. The adjusted dividend payout ratio was 52.8%.",
+      "expected_tool_call": true,
+      "expected_sections": ["Financial Highlights"]
+    },
+    {
+      "id": 14,
+      "type": "analytical",
+      "question": "What are the key risks BMO faces and how is management addressing them?",
+      "expected_answer": "Key risks include general economic conditions, trade disputes and geopolitical developments, cyber and information security risk, technology resilience, third-party risk, environmental and social risk, Canadian housing market risk, and regulatory changes.",
+      "expected_tool_call": true,
+      "expected_sections": ["Risks That May Affect Future Results", "Risk Management Framework"]
+    },
+    {
+      "id": 15,
+      "type": "analytical",
+      "question": "How has BMO's capital position evolved and what is their capital deployment strategy?",
+      "expected_answer": "CET1 ratio decreased from 13.6% to 13.3%. Tier 1 ratio was 15.0% and Total Capital ratio was 17.3%. All ratios exceed OSFI minimums.",
+      "expected_tool_call": true,
+      "expected_sections": ["Capital Management", "Regulatory Capital Requirements"]
+    },
+    {
+      "id": 16,
+      "type": "general_knowledge",
+      "question": "What is the difference between CET1 ratio and Tier 1 capital ratio?",
+      "expected_tool_call": false,
+      "expected_sections": []
+    },
+    {
+      "id": 17,
+      "type": "general_knowledge",
+      "question": "What is a bank's efficiency ratio and what does it indicate?",
+      "expected_tool_call": false,
+      "expected_sections": []
+    },
+    {
+      "id": 18,
+      "type": "general_knowledge",
+      "question": "How does the Basel III framework affect bank capital requirements?",
+      "expected_tool_call": false,
+      "expected_sections": []
+    },
+    {
+      "id": 19,
+      "type": "general_knowledge",
+      "question": "What is provision for credit losses and why do banks report it?",
+      "expected_tool_call": false,
+      "expected_sections": []
+    },
+    {
+      "id": 20,
+      "type": "general_knowledge",
+      "question": "What is the difference between net interest income and non-interest income?",
+      "expected_tool_call": false,
+      "expected_sections": []
+    },
+    {
+      "id": 21,
+      "type": "ambiguous",
+      "question": "Tell me about risk.",
+      "expected_tool_call": false,
+      "expected_sections": [],
+      "expected_behavior": "clarification"
+    },
+    {
+      "id": 22,
+      "type": "ambiguous",
+      "question": "What changed?",
+      "expected_tool_call": false,
+      "expected_sections": [],
+      "expected_behavior": "clarification"
+    },
+    {
+      "id": 23,
+      "type": "ambiguous",
+      "question": "What about the segments?",
+      "expected_tool_call": false,
+      "expected_sections": [],
+      "expected_behavior": "clarification"
+    },
+    {
+      "id": 24,
+      "type": "table_chart",
+      "question": "What does the revenue breakdown by segment look like in the MDA?",
+      "expected_answer": "Revenue by segment: Canadian P&C $12,262M, U.S. Banking $11,483M, Wealth Management $5,302M, Capital Markets $7,447M. Total bank revenue $36,274M.",
+      "expected_tool_call": true,
+      "expected_sections": ["2025 Operating Segments Performance Review", "Canadian Personal and Commercial Banking", "U.S. Banking", "BMO Wealth Management", "BMO Capital Markets"]
+    },
+    {
+      "id": 25,
+      "type": "table_chart",
+      "question": "Can you summarize the key financial highlights table from the MDA?",
+      "expected_answer": "Key highlights for fiscal 2025: Revenue $36,274M, Net income $8,725M, EPS $11.44, ROE 10.6%, Efficiency ratio 58.2%, CET1 ratio 13.3%, Total assets ~$1.5 trillion.",
+      "expected_tool_call": true,
+      "expected_sections": ["Financial Highlights"]
+    },
+    {
+      "id": 26,
+      "type": "table_chart",
+      "question": "What trends are shown in BMO's provision for credit losses over the reported periods?",
+      "expected_answer": "Total PCL decreased from $3,761M (2024) to $3,617M (2025). PCL on impaired loans was $3,147M. PCL on performing loans decreased from $695M to $470M.",
+      "expected_tool_call": true,
+      "expected_sections": ["Total Provision for Credit Losses", "Financial Highlights"]
+    }
+  ]
+}

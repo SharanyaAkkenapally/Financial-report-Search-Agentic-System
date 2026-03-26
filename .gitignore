@@ -1,0 +1,8 @@
+.env
+data/bmo_ar2025_MDA.pdf
+data/test_poppler_output.txt
+evaluation/venv/
+__pycache__/
+*.pyc
+.DS_Store
+evaluation/.deepeval/
